@@ -3,6 +3,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import '../services/firebase_auth_service.dart';
 
+// Mi controlador
 class AuthController extends ChangeNotifier {
   final FirebaseAuthService _authService = FirebaseAuthService();
   bool _isLoading = false;

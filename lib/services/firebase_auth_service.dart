@@ -1,5 +1,6 @@
 import 'package:firebase_auth/firebase_auth.dart';
 
+// Mi controlador
 class FirebaseAuthService {
   // Constructor privado para asegurar una única instancia en memoria
   FirebaseAuthService._internal();
